@@ -1,0 +1,122 @@
+<div class="table-container">
+  <table>
+    <thead>
+      <tr>
+        <th>Nagłówek 1</th>
+        <th>Nagłówek 2</th>
+        <th>Nagłówek 3</th>
+        <th>Nagłówek 1</th>
+        <th>Nagłówek 2</th>
+        <th>Nagłówek 3</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>1</td>
+        <td>Dane 2</td>
+        <td>Dane 3</td>
+        <td>Jakis za długi tekst</td>
+        <td>Dane 2</td>
+        <td>Actions</td>
+      </tr>
+      <!-- Kolejne wiersze -->
+      <tr>
+        <td>1</td>
+        <td>Dane 2</td>
+        <td>Dane 3</td>
+        <td>Jakis za długi tekst</td>
+        <td>Dane 2</td>
+        <td>Actions</td>
+      </tr>
+      <!-- Kolejne wiersze -->
+      <tr>
+        <td>1</td>
+        <td>Dane 2</td>
+        <td>Dane 3</td>
+        <td>Jakis za długi tekst</td>
+        <td>Dane 2</td>
+        <td>Actions</td>
+      </tr>
+      <!-- Kolejne wiersze -->
+      <tr>
+        <td>1</td>
+        <td>Dane 2</td>
+        <td>Dane 3</td>
+        <td>Jakis za długi tekst</td>
+        <td>Dane 2</td>
+        <td>Actions</td>
+      </tr>
+      <!-- Kolejne wiersze -->
+      <tr>
+        <td>1</td>
+        <td>Dane 2</td>
+        <td>Dane 3</td>
+        <td>Jakis za długi tekst</td>
+        <td>Dane 2</td>
+        <td>Actions</td>
+      </tr>
+      <!-- Kolejne wiersze -->
+      <tr>
+        <td>1</td>
+        <td>Dane 2</td>
+        <td>Dane 3</td>
+        <td>Jakis za długi tekst</td>
+        <td>Dane 2</td>
+        <td>Actions</td>
+      </tr>
+      <!-- Kolejne wiersze -->
+      <tr>
+        <td>1</td>
+        <td>Dane 2</td>
+        <td>Dane 3</td>
+        <td>Jakis za długi tekst</td>
+        <td>Dane 2</td>
+        <td>Actions</td>
+      </tr>
+      <!-- Kolejne wiersze -->
+    </tbody>
+  </table>
+</div>
+
+<style>
+  .table-container {
+    width: 100%;
+    /* max-height: 200px; */
+    overflow: auto;
+    border-top: 1px solid #e5e7eb;
+  }
+  
+  table {
+    width: 100%;
+    /* Wymusza równe traktowanie kolumn niezależnie od zawartości */
+    table-layout: fixed; 
+    border-collapse: collapse;
+  }
+  
+  th, td {
+    padding: 8px;
+    border-bottom: 1px solid #ddd;
+  }
+
+  th, td {
+    /* 2. Każda kolumna zajmie dokładnie tyle samo miejsca (3 kolumny = ~33.3%) */
+    width: 25%; 
+    /* 3. Wymusza równą wysokość komórek */
+    height: 50px; 
+    padding: 8px;
+    text-align: center;
+    border: 1px solid #ddd;
+    
+    /* 4. Zapobiega rozszerzaniu komórek przez zbyt długi tekst */
+    /* overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap; */
+  }
+  
+  th {
+    position: sticky;
+    top: 0;
+    background: white;
+    vertical-align: bottom;
+  }  
+</style>

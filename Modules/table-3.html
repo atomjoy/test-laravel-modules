@@ -1,0 +1,191 @@
+<div class="table-wrapper">
+  <table class="responsive-table">
+    <thead>
+      <tr>
+        <th>Nagłówek 1</th>
+        <th>Nagłówek 2</th>
+        <th>Nagłówek 3</th>
+        <th>Nagłówek 1</th>
+        <th>Nagłówek 2</th>
+        <th>Nagłówek 3</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td data-label="ID">1</td>
+        <td data-label="Name">Dane 2</td>
+        <td data-label="Email">Dane 3</td>
+        <td data-label="Text">Jakis za długi tekst</td>
+        <td data-label="Status">Active</td>
+        <td data-label="Actions">Actions</td>
+      </tr>
+      <!-- Kolejne wiersze -->
+      <tr>
+        <td data-label="ID">1</td>
+        <td data-label="Name">Dane 2</td>
+        <td data-label="Email">Dane 3</td>
+        <td data-label="Text">Jakis za długi tekst</td>
+        <td data-label="Status">Active</td>
+        <td data-label="Actions">Actions</td>
+      </tr>
+      <!-- Kolejne wiersze -->
+      <tr>
+        <td data-label="ID">1</td>
+        <td data-label="Name">Dane 2</td>
+        <td data-label="Email">Dane 3</td>
+        <td data-label="Text">Jakis za długi tekst</td>
+        <td data-label="Status">Active</td>
+        <td data-label="Actions">Actions</td>
+      </tr>
+      <!-- Kolejne wiersze -->
+      <tr>
+        <td data-label="ID">1</td>
+        <td data-label="Name">Dane 2</td>
+        <td data-label="Email">Dane 3</td>
+        <td data-label="Text">Jakis za długi tekst</td>
+        <td data-label="Status">Active</td>
+        <td data-label="Actions">Actions</td>
+      </tr>
+      <!-- Kolejne wiersze -->
+      <tr>
+        <td data-label="ID">1</td>
+        <td data-label="Name">Dane 2</td>
+        <td data-label="Email">Dane 3</td>
+        <td data-label="Text">Jakis za długi tekst</td>
+        <td data-label="Status">Active</td>
+        <td data-label="Actions">Actions</td>
+      </tr>
+      <!-- Kolejne wiersze -->
+      <tr>
+        <td data-label="ID">1</td>
+        <td data-label="Name">Dane 2</td>
+        <td data-label="Email">Dane 3</td>
+        <td data-label="Text">Jakis za długi tekst</td>
+        <td data-label="Status">Active</td>
+        <td data-label="Actions">Actions</td>
+      </tr>
+      <!-- Kolejne wiersze -->
+    </tbody>
+  </table>
+</div>
+
+<style>
+  /* --- PODSTAWOWE STYLE TABELI (DESKTOP) --- */
+.table-wrapper {
+  /* max-height: 400px; */
+  float: left;
+  width: 100%;
+  overflow: auto;
+  border-top: 1px solid #e5e7eb;;
+}
+
+.responsive-table table {
+  width: 100%;
+  /* Wymusza równe traktowanie kolumn niezależnie od zawartości */
+  table-layout: fixed; 
+  border-collapse: collapse;
+  border: 0px;
+  color: #374151;
+  box-sizing: border-box;
+}
+
+.responsive-table th, 
+.responsive-table td {  
+  font-size: 15px;
+  width: 25%;
+  padding: 1rem 1.25rem;
+  text-align: left;
+  border-bottom: 1px solid #e5e7eb;  
+  
+  /* Zapobiega rozszerzaniu komórek przez zbyt długi tekst */
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.responsive-table th {  
+  color: #4b5563;
+  font-weight: 600;
+  font-size: 0.80rem;
+  letter-spacing: 0.05em;  
+  text-transform: uppercase;
+}  
+
+.responsive-table th:last-child,
+.responsive-table td:last-child {  
+  text-align: right;
+  border-right-width: 0;
+}
+
+.responsive-table tr:last-child td {
+  border-bottom-width: 0;
+}
+
+.responsive-table tr:hover {
+  background-color: #f9fafb;
+}
+
+@media (max-width: 767px) {
+  .table-wrapper {    
+    float: left;
+    width: 100%;
+    overflow: hidden;    
+  }
+
+  /* Ukrywamy tradycyjny nagłówek tabeli */
+  .responsive-table thead {
+    display: none;
+  }
+
+  /* Przekształcamy tabelę, wiersze i komórki w bloki (karty) */
+  .responsive-table, 
+  .responsive-table tbody, 
+  .responsive-table tr, 
+  .responsive-table td {
+    float: left;
+    width: 100%;
+    display: block;
+    box-sizing: border-box;
+  }
+
+  .responsive-table tr {
+    border-block: 1px solid #e5e7eb;
+    margin-block: 2rem;
+  }
+
+  .responsive-table td {
+    display: flex;    
+    justify-content: space-between;    
+    align-items: center;     
+    padding: 0.5rem 1rem;    
+    border-bottom: 0px solid #e5e7eb;
+  }
+
+  /* Dynamiczne wstrzykiwanie nazw kolumn z atrybutu data-label="" */
+  .responsive-table td::before {
+    content: attr(data-label);
+    font-weight: 600;
+    color: #4b5563;
+    text-align: left;
+    font-size: 0.85rem;
+    padding-right: 1rem;
+    white-space: nowrap; 
+  }
+
+  /* Wyrównanie akcji (przycisków) na mobile */
+  .responsive-table td.actions-cell {
+    display: flex;
+    align-items: center;
+    justify-content: space-between; /* Etykieta po lewej, kontener ikonek po prawej */
+    border-top: 1px dashed #e5e7eb;
+    margin-top: 0.5rem;
+    padding-top: 0.75rem;
+  }
+
+  /* Wymuszamy, by na mobile kontener trzymał ikony blisko siebie */
+  .responsive-table td.actions-cell .actions-wrapper {
+    justify-content: flex-end;
+    flex: initial; /* Zapobiega rozciąganiu się na całą szerokość */
+  }
+}
+</style>
